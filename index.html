@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The 5 Love Languages (Islamic Edition)</title>
+    <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@300;400;600;700&family=Merriweather:wght@300;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary-color: #5c2323; /* Royal Maroon - Respect & Warmth */
+            --accent-gold: #c5a059; /* Islamic Gold */
+            --bg-cream: #f9f7f2;
+            --text-dark: #2c2c2c;
+            --white: #ffffff;
+        }
+
+        body {
+            font-family: 'Hind Siliguri', sans-serif;
+            background-color: var(--bg-cream);
+            color: var(--text-dark);
+            margin: 0;
+            padding: 40px;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: var(--white);
+            padding: 50px;
+            border-top: 10px solid var(--primary-color);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+            position: relative;
+        }
+
+        /* Header Design */
+        header {
+            text-align: center;
+            margin-bottom: 40px;
+            border-bottom: 1px solid #ddd;
+            padding-bottom: 30px;
+        }
+
+        h1 {
+            font-family: 'Merriweather', serif;
+            color: var(--primary-color);
+            font-size: 2.2em;
+            margin: 0;
+            line-height: 1.2;
+        }
+
+        .subtitle {
+            font-size: 1.1em;
+            color: #666;
+            margin-top: 10px;
+            font-weight: 500;
+            font-style: italic;
+        }
+
+        .intro-box {
+            background-color: rgba(197, 160, 89, 0.1); /* Light Gold */
+            padding: 20px;
+            border-radius: 8px;
+            margin-bottom: 40px;
+            font-size: 0.95em;
+            border-left: 4px solid var(--accent-gold);
+        }
+
+        /* Language Cards */
+        .language-card {
+            margin-bottom: 30px;
+            page-break-inside: avoid;
+        }
+
+        .card-header {
+            display: flex;
+            align-items: center;
+            margin-bottom: 15px;
+        }
+
+        .icon-circle {
+            width: 40px;
+            height: 40px;
+            background-color: var(--primary-color);
+            color: var(--white);
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-weight: bold;
+            font-size: 1.2em;
+            margin-right: 15px;
+            font-family: 'Merriweather', serif;
+        }
+
+        .card-title {
+            font-size: 1.3em;
+            font-weight: 700;
+            color: var(--primary-color);
+        }
+
+        .card-content {
+            border-left: 2px solid #eee;
+            padding-left: 25px;
+            margin-left: 20px;
+        }
+
+        .section-label {
+            font-weight: 700;
+            color: var(--accent-gold);
+            text-transform: uppercase;
+            font-size: 0.85em;
+            display: block;
+            margin-top: 10px;
+            margin-bottom: 3px;
+            letter-spacing: 0.5px;
+        }
+
+        .sunnah-box {
+            background-color: #fcfcfc;
+            border: 1px dashed var(--accent-gold);
+            padding: 10px 15px;
+            border-radius: 5px;
+            margin: 10px 0;
+            font-style: italic;
+            color: #555;
+            font-size: 0.9em;
+        }
+
+        .action-list {
+            margin: 0;
+            padding-left: 20px;
+        }
+        .action-list li {
+            margin-bottom: 5px;
+        }
+
+        /* Quiz Section */
+        .quiz-section {
+            background-color: var(--primary-color);
+            color: var(--white);
+            padding: 30px;
+            border-radius: 10px;
+            margin-top: 50px;
+        }
+
+        .quiz-title {
+            text-align: center;
+            font-size: 1.5em;
+            font-weight: 700;
+            margin-bottom: 20px;
+            border-bottom: 1px solid rgba(255,255,255,0.2);
+            padding-bottom: 10px;
+            font-family: 'Merriweather', serif;
+        }
+
+        .quiz-item {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 10px;
+            padding-bottom: 10px;
+            border-bottom: 1px solid rgba(255,255,255,0.1);
+        }
+        .quiz-item:last-child { border-bottom: none; }
+        
+        .q-question { font-weight: 500; }
+        .q-answer { color: var(--accent-gold); font-weight: 700; text-align: right; margin-left: 10px; }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            margin-top: 50px;
+            padding-top: 20px;
+            border-top: 1px solid #eee;
+            font-size: 0.9em;
+            color: #777;
+        }
+
+        .social-links {
+            margin-top: 15px;
+        }
+        .social-links a {
+            color: var(--primary-color);
+            text-decoration: none;
+            font-weight: 600;
+            margin: 0 10px;
+            border-bottom: 1px dotted var(--primary-color);
+        }
+
+        @media print {
+            body { background: #fff; padding: 0; }
+            .container { box-shadow: none; width: 100%; padding: 30px; }
+            .intro-box, .quiz-section { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+            .social-links a { border: none; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <header>
+        <h1>The 5 Love Languages</h1>
+        <div style="font-size: 1.2em; color: var(--accent-gold); font-family: 'Merriweather', serif;">(Islamic Edition)</div>
+        <div class="subtitle">তারা মুখে বলে না, কিন্তু আচরণে বোঝায়। আপনি কি সেই ভাষা পড়তে পারছেন?</div>
+    </header>
+
+    <div class="intro-box">
+        আধুনিক সাইকোলজি বলে, মানুষের ভালোবাসা প্রকাশের ৫টি ভাষা আছে (Gary Chapman’s Theory)। আমাদের সাউথ এশিয়ান বাবা-মায়েরা ‘বিলাতী’ স্টাইলে ভালোবাসা প্রকাশ করেন না, তাদের স্টাইলটা একটু ‘ওল্ড স্কুল’।<br><br>
+        <strong>সমস্যা হয় তখন,</strong> যখন আপনি তাদের কাছে "Words of Affirmation" (প্রশংসা) আশা করেন, কিন্তু তারা আপনাকে দিচ্ছেন "Acts of Service" (আপনার জন্য খেটে যাওয়া)। ফ্রিকোয়েন্সি না মেলায় মনে হয়— "তারা আমাকে বুঝেই না!"
+    </div>
+
+    <div class="language-card">
+        <div class="card-header">
+            <div class="icon-circle">1</div>
+            <div class="card-title">খেদমত বা সেবা (Acts of Service)</div>
+        </div>
+        <div class="card-content">
+            <span class="section-label">THEIR EXPRESSION:</span>
+            অধিকাংশ দেশি বাবা-মায়ের লাভ ল্যাঙ্গুয়েজ এটি। মা যখন বলেন, "খেয়েছিস?" বা বাবা যখন রোদে পুড়ে বাজার করে আনেন—এটাই তাদের "আই লাভ ইউ"।
+            
+            <div class="sunnah-box">
+                🕌 <strong>Sunnah Hack:</strong> রাসুল (সা.) বলেছেন, "পিতামাতার সন্তুষ্টিতেই আল্লাহর সন্তুষ্টি।"
+            </div>
+
+            <span class="section-label">YOUR ACTION:</span>
+            <ul class="action-list">
+                <li>তাদের কাজ করে দিন। বাবা বাজার থেকে ফিরলে হাত থেকে ব্যাগটা নিন।</li>
+                <li>মায়ের কাজ কমিয়ে দিন।</li>
+                <li><strong>Pro Tip:</strong> মুখের কথার চেয়ে এক গ্লাস পানি এগিয়ে দেওয়া তাদের কাছে অনেক বেশি দামি।</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="language-card">
+        <div class="card-header">
+            <div class="icon-circle">2</div>
+            <div class="card-title">সম্মানজনক কথা (Words of Affirmation)</div>
+        </div>
+        <div class="card-content">
+            <span class="section-label">THEIR EXPRESSION:</span>
+            আমাদের বাবা-মায়েরা নিজেরা হয়তো প্রশংসা করতে জানেন না, কিন্তু তারা শুনতে ভীষণ পছন্দ করেন।
+            
+            <div class="sunnah-box">
+                🕌 <strong>Quranic Insight:</strong> আল্লাহ বলেছেন, "তাদের সাথে সম্মানজনক (কারিম) কথা বলো।"
+            </div>
+
+            <span class="section-label">YOUR ACTION:</span>
+            <ul class="action-list">
+                <li>বাবার স্ট্রাগলকে স্বীকৃতি দিন: "বাবা, তুমি আমাদের জন্য যা করেছ, তা অতুলনীয়।"</li>
+                <li>মায়ের রান্নার প্রশংসা করুন: "আজকের ডালটা অমৃত হয়েছে মা।"</li>
+                <li>তাদের ছোটখাটো অর্জনে বাহবা দিন। এটি তাদের ‘সেলফ-স্টিম’ বাড়ায়।</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="language-card">
+        <div class="card-header">
+            <div class="icon-circle">3</div>
+            <div class="card-title">গুণগত সময় (Quality Time)</div>
+        </div>
+        <div class="card-content">
+            <span class="section-label">THEIR EXPRESSION:</span>
+            সমস্যা: আমরা পাশে বসে থাকি ঠিকই, কিন্তু চোখ থাকে ফোনের স্ক্রিনে। এটা তাদের অপমানিত বোধ করায়।
+            
+            <div class="sunnah-box">
+                🕌 <strong>Sunnah Hack (Suhbah):</strong> রাসুল (সা.) যখন কারো সাথে কথা বলতেন, তিনি পুরো শরীর ঘুরিয়ে তার দিকে মনোযোগ দিতেন।
+            </div>
+
+            <span class="section-label">YOUR ACTION:</span>
+            <ul class="action-list">
+                <li><strong>The 20-Minute Rule:</strong> প্রতিদিন ২০ মিনিট ফোনটা অন্য ঘরে রেখে তাদের সাথে বসুন।</li>
+                <li>তাদের ছোটবেলার গল্প শুনতে চান। তারা অতীত রোমন্থন করতে ভালোবাসেন।</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="language-card">
+        <div class="card-header">
+            <div class="icon-circle">4</div>
+            <div class="card-title">উপহার (Receiving Gifts)</div>
+        </div>
+        <div class="card-content">
+            <span class="section-label">THEIR EXPRESSION:</span>
+            উপহার মানেই দামী কিছু হতে হবে না। উপহার মানে হলো— "আমি আপনার কথা মনে রেখেছি।"
+            
+            <div class="sunnah-box">
+                🕌 <strong>Hadith:</strong> "তোমরা একে অপরকে উপহার দাও, ভালোবাসা বাড়বে।" (বুখারী)
+            </div>
+
+            <span class="section-label">YOUR ACTION:</span>
+            <ul class="action-list">
+                <li>বাবার জন্য আতর, তসবিহ বা তার পছন্দের কোনো নাস্তা।</li>
+                <li>মায়ের জন্য পছন্দের রঙের কাপড় বা পান-সুপারি।</li>
+                <li>কোনো অকেশন ছাড়াই উপহার দিন। এর ইমোশনাল ইম্প্যাক্ট অনেক বেশি।</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="language-card">
+        <div class="card-header">
+            <div class="icon-circle">5</div>
+            <div class="card-title">স্পর্শ (Physical Touch)</div>
+        </div>
+        <div class="card-content">
+            <span class="section-label">THEIR EXPRESSION:</span>
+            বড় হওয়ার পর বাবা-মায়ের সাথে আমাদের শারীরিক দূরত্ব বেড়ে যায়। অথচ স্পর্শ অক্সিটোসিন (Love Hormone) রিলিজ করে যা স্ট্রেস কমায়।
+            
+            <div class="sunnah-box">
+                🕌 <strong>Sunnah Hack:</strong> ফাতিমা (রা.) যখন আসতেন, রাসুল (সা.) দাঁড়িয়ে যেতেন, তার হাতে চুমু খেতেন এবং নিজের জায়গায় বসাতেন।
+            </div>
+
+            <span class="section-label">YOUR ACTION:</span>
+            <ul class="action-list">
+                <li>বাসা থেকে বের হওয়ার সময় বা ঢোকার সময় সালাম দিয়ে মুসাফাহ (হ্যান্ডশেক) করুন।</li>
+                <li>মায়ের মাথায় হাত বুলিয়ে দিন বা চুল আঁচড়ে দিন।</li>
+                <li>সুযোগ পেলে জড়িয়ে ধরুন। প্রথম প্রথম অদ্ভুত লাগলেও, এটি বরফের মতো জমা দূরত্ব গলিয়ে দেবে।</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="quiz-section">
+        <div class="quiz-title">🚀 কুইজ: আপনার বাবা-মায়ের লাভ ল্যাঙ্গুয়েজ কোনটি?</div>
+        
+        <div class="quiz-item">
+            <span class="q-question">তারা কি সবসময় আপনার খাবার-দাবার নিয়ে চিন্তিত?</span>
+            <span class="q-answer">Acts of Service</span>
+        </div>
+        <div class="quiz-item">
+            <span class="q-question">তারা কি আপনার সাথে বসে গল্প করতে চায়?</span>
+            <span class="q-answer">Quality Time</span>
+        </div>
+        <div class="quiz-item">
+            <span class="q-question">তারা কি ছোটখাটো জিনিস কিনে দিলে খুব খুশি হয়?</span>
+            <span class="q-answer">Receiving Gifts</span>
+        </div>
+        <div class="quiz-item">
+            <span class="q-question">তারা কি অসুস্থ হলে আপনার হাতের সেবা চায়?</span>
+            <span class="q-answer">Physical Touch</span>
+        </div>
+        <div class="quiz-item">
+            <span class="q-question">তারা কি চায় আপনি তাদের সিদ্ধান্তের প্রশংসা করেন?</span>
+            <span class="q-answer">Words of Affirmation</span>
+        </div>
+        
+        <div style="text-align: center; margin-top: 20px; font-weight: bold; color: var(--accent-gold);">
+            চ্যালেঞ্জ: আজই তাদের প্রাইমারি লাভ ল্যাঙ্গুয়েজটি আইডেন্টিফাই করুন এবং সে অনুযায়ী আচরণ করুন। ম্যাজিক দেখতে পাবেন ইনশাআল্লাহ!
+        </div>
+    </div>
+
+    <footer>
+        <div style="font-weight: bold; color: var(--primary-color);">ইহতিশামুল হক নাঈম</div>
+        <div>AI Engineer & Islamic Scholar</div>
+        <div class="social-links">
+            <a href="https://www.facebook.com/naeemazhar2" target="_blank">FACEBOOK</a>
+            <a href="https://www.youtube.com/@IHTISHAMUL" target="_blank">YOUTUBE</a>
+        </div>
+    </footer>
+</div>
+
+</body>
+</html>
